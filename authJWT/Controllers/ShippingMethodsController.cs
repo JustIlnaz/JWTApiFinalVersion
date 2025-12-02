@@ -51,7 +51,7 @@ namespace authJWT.Controllers
 
             return CreatedAtAction(nameof(GetShippingMethods), new { id = method.Id }, method);
         }
-
+         
         [HttpPut]
         [AuthorizeRole("Администратор")]
         public async Task<IActionResult> UpdateShippingMethod([FromBody] UpdateShippingMethodRequest request)
